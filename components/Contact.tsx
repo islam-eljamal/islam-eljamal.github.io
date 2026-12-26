@@ -27,9 +27,7 @@ export default function Contact() {
             </h2>
           </div>
           <p className="text-[18px] leading-relaxed text-muted lg:col-span-8">
-            I set the brief and the direction, and reviewed the result. <span className="text-ink">Claude Code</span> wrote
-            the code with Next.js, GSAP, Lenis and React Bits, using the design and animation skills I installed for it. Every number
-            on this page comes from my CV, my certificates or the app’s own records.
+            I set the direction for this portfolio. <span className="text-ink">Claude Code</span> built the original site with Next.js, GSAP, Lenis and React Bits. I used <span className="text-ink">Codex</span> to add the interactive examples using files and results from my own projects.
           </p>
         </div>
       </section>
@@ -44,7 +42,7 @@ export default function Contact() {
             <span className="serif text-accent">operations smarter.</span>
           </h2>
           <p data-reveal="rise" className="mt-8 max-w-[36rem] text-[18px] leading-relaxed text-muted">
-            Looking for a Working Student role in Berlin from November 2026, about 20 hours a week, in operations, procurement, data,
+            Looking for a Working Student role in Berlin, about 20 hours a week, in operations, procurement, data,
             project management or AI.
           </p>
 

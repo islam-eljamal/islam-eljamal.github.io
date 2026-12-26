@@ -1,4 +1,4 @@
-// Every fact on the site lives here. Sources: CV, certificates, Personal Wallet fact sheet (18 Nov 2026).
+// Sources: CV, certificates and Personal Wallet fact sheet (18 Nov 2026).
 
 export const site = {
   name: 'Islam El Jamal',
@@ -8,12 +8,12 @@ export const site = {
   linkedin: 'https://www.linkedin.com/in/islam-hadi-el-jamal-36b3aa25a',
   github: 'https://github.com/islam-eljamal',
   cv: '/Islam-El-Jamal-CV.pdf',
-  availability: 'Working Student · approx. 20 hrs/week · from November 2026',
+  availability: 'Working Student · approx. 20 hrs/week',
 };
 
 export const stats = [
-  { value: 110653, label: 'lines of Swift in my iPhone app, built by directing AI agents' },
-  { value: 1993, label: 'automated tests passing in the latest release round' },
+  { value: 3, label: 'projects in planning, photo privacy and personal finance' },
+  { value: 1993, label: 'automated tests passed in a Personal Wallet release review' },
   { value: 5, label: 'roles in procurement, accounting, service and data since 2021' },
   { value: 6, label: 'certificates, including Google AI Essentials' },
 ];
@@ -188,12 +188,12 @@ export const experience = [
 
 export const education = [
   {
-    title: "Master's in International Business Management",
-    org: 'UE University, Berlin',
+    title: 'MSc in International Business Management',
+    org: 'University of Europe for Applied Sciences (UE), Berlin',
     date: '2026 – ongoing',
   },
   {
-    title: 'B.Sc. Management Information Systems',
+    title: 'Bachelor’s in Management Information Systems',
     org: 'AUT (American University of Technology), Halat, Lebanon',
     date: '2023 – 06/2026',
   },
@@ -266,4 +266,4 @@ export const certificates = [
 ];
 
 export const story =
-  'I grew up in Tripoli, Lebanon, and started working while studying: in procurement, accounting, customer service and data. Every job taught me the same lesson: businesses run on clean data and smooth processes. Then I discovered what AI can do. I now build with AI agents every day, from a personal finance app to a team of agents I coordinate and watch in real time. Today I’m in Berlin doing my Master’s in International Business Management, specializing in how AI can make operations faster, smarter and more human.';
+  'I grew up in Tripoli, Lebanon, and worked in procurement, accounting, customer service and data while studying. At Nini Hospital I tracked orders, followed up with suppliers and helped monitor stock. That’s why I care about clean data and the decisions people make with it. Today I’m pursuing an MSc in International Business Management at UE Berlin and using AI agents to build tools that help people plan projects, manage money and review what they share.';

@@ -46,11 +46,12 @@ function ModeSwitch({ mode, setMode }: { mode: Mode; setMode: (m: Mode) => void 
 export default function WalletCase() {
   const [active, setActive] = useState(0);
   const [mode, setMode] = useState<Mode>('light');
-  const [playing, setPlaying] = useState(true);
+  const [playing, setPlaying] = useState(false);
   const video = useRef<HTMLVideoElement>(null);
   const steps = useRef<(HTMLDivElement | null)[]>([]);
 
   useEffect(() => {
+    setPlaying(!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
     const io = new IntersectionObserver(
       (entries) => {
         entries.forEach((e) => {
@@ -66,11 +67,6 @@ export default function WalletCase() {
   useEffect(() => {
     const v = video.current;
     if (!v) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      v.pause();
-      setPlaying(false);
-      return;
-    }
     const io = new IntersectionObserver(([e]) => {
       if (e.isIntersecting && playing) v.play().catch(() => {});
       else v.pause();
@@ -92,10 +88,10 @@ export default function WalletCase() {
   };
 
   return (
-    <div className="mt-24 md:mt-32">
+    <div id="personal-wallet">
       <div className="flex flex-col gap-6 border-t border-line pt-8 md:flex-row md:items-end md:justify-between">
         <div>
-          <span className="font-mono text-[12px] uppercase tracking-[0.14em] text-accent">Case 01</span>
+          <span className="eyebrow">03 / iPhone app</span>
           <h3 data-reveal="heading" className="mt-3 text-[clamp(2rem,4vw,3.25rem)] font-semibold leading-none tracking-[-0.035em]">
             Personal Wallet
           </h3>

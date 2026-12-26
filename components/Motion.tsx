@@ -37,7 +37,8 @@ export default function Motion() {
       const el = document.querySelector(id);
       if (!el) return;
       e.preventDefault();
-      lenis.scrollTo(el as HTMLElement, { offset: id === '#top' ? 0 : -72, duration: 1.4 });
+      // Lenis reads scroll-margin-top from each anchor.
+      lenis.scrollTo(el as HTMLElement, { duration: 1.4 });
       history.replaceState(null, '', id);
     };
     document.addEventListener('click', onClick);

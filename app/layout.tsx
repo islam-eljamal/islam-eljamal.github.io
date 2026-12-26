@@ -8,7 +8,7 @@ import './globals.css';
 const url = 'https://islam-eljamal.github.io';
 const title = 'Islam El Jamal · Business operations, powered by AI';
 const description =
-  'Business Information Systems graduate and Master’s student in Berlin. Procurement, data and operations experience, and a native iPhone app built by directing AI agents.';
+  'Explore Privacy Lens, Project Intelligence and Personal Wallet, three AI-assisted projects by Islam El Jamal, a Management Information Systems graduate in Berlin.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(url),
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
     title,
     description,
     siteName: 'Islam El Jamal',
-    images: [{ url: '/og.jpg', width: 1200, height: 630, alt: 'Islam El Jamal, business operations powered by AI' }],
+    images: [{ url: '/portfolio.jpg', width: 1200, height: 630, alt: 'Islam El Jamal, business operations powered by AI' }],
   },
-  twitter: { card: 'summary_large_image', title, description, images: ['/og.jpg'] },
+  twitter: { card: 'summary_large_image', title, description, images: ['/portfolio.jpg'] },
   icons: { icon: '/icon.svg' },
 };
 

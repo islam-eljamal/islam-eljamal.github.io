@@ -55,7 +55,7 @@ export default function Hero() {
         <div className="lg:col-span-7">
           <div data-hero data-hero-pill className="mb-8 inline-flex min-h-9 items-center gap-3 rounded-full border border-line bg-ink/[0.03] px-4 text-[13px] text-muted backdrop-blur">
             <span className="live-dot" />
-            <span>Open to Working Student roles<span className="hidden sm:inline"> in Berlin · from Nov 2026</span></span>
+            <span>Open to Working Student roles<span className="hidden sm:inline"> in Berlin</span></span>
           </div>
 
           <h1 className="sr-only">Islam El Jamal, business operations powered by AI</h1>
@@ -75,13 +75,12 @@ export default function Hero() {
           </p>
 
           <p data-hero data-hero-copy className="mt-6 max-w-[34rem] text-[17px] leading-relaxed text-muted">
-            Business Information Systems graduate and Master’s student in Berlin. Roles in procurement, accounting, customer
-            service and data since 2021, and a native iPhone app I built by directing a small team of AI agents.
+            I’m a Management Information Systems graduate in Berlin with experience in procurement, accounting and data analysis. I use AI to build tools for project planning, photo privacy and personal finance.
           </p>
 
           <div data-hero data-hero-cta className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
-            <a href="#ai-lab" className="btn btn-primary w-full sm:w-auto">
-                See my AI work
+            <a href="#projects" className="btn btn-primary w-full sm:w-auto">
+                Explore my projects
                 <svg className="arrow arrow-down" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden>
                   <path d="M7 1v12m0 0 5-5m-5 5L2 8" stroke="currentColor" strokeWidth="1.6" />
                 </svg>
@@ -124,8 +123,8 @@ export default function Hero() {
 
       <div className="wrap mt-16 pb-8 lg:mt-10">
         <div data-hero-facts className="flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-line pt-6 font-mono text-[12px] uppercase tracking-[0.12em] text-dim">
-          <span data-hero>B.Sc. Management Information Systems</span>
-          <span data-hero>Master’s · UE University Berlin</span>
+          <span data-hero>Bachelor’s · Management Information Systems</span>
+          <span data-hero>MSc · International Business Management · UE Berlin</span>
           <span data-hero>Arabic · English B2 · German A2</span>
           <span data-hero className="ml-auto hidden items-center gap-2 md:flex">
             Scroll

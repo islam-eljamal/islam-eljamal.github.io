@@ -1,7 +1,6 @@
 'use client';
 
 import { useCallback, useState } from 'react';
-import WalletCase from './WalletCase';
 import OrgChart from './OrgChart';
 import Workflow from './Workflow';
 import PixelOffice from './PixelOffice';
@@ -12,7 +11,7 @@ type Ev = { id: number; who: string; text: string; tone: string };
 function CaseHead({ n, title, children }: { n: string; title: React.ReactNode; children: React.ReactNode }) {
   return (
     <div className="border-t border-line pt-8">
-      <span className="font-mono text-[12px] uppercase tracking-[0.14em] text-accent">Case {n}</span>
+      <span className="font-mono text-[12px] uppercase tracking-[0.14em] text-accent">Inside the lab / {n}</span>
       <h3 data-reveal="heading" className="mt-3 max-w-[22ch] text-[clamp(2rem,4vw,3.25rem)] font-semibold leading-[1.02] tracking-[-0.035em]">
         {title}
       </h3>
@@ -37,15 +36,12 @@ export default function AiLab() {
           I don’t just use AI. <span className="serif text-accent">I run a small company of it.</span>
         </h2>
         <p data-reveal="rise" className="mt-8 max-w-[40rem] text-[18px] leading-relaxed text-muted">
-          One founder, three AI agents and a native iPhone app, with rules that keep every claim honest. Here is what we built and
-          how the team works.
+          Here’s how I organized the work behind Personal Wallet, from the first brief to the final review.
         </p>
 
-        <WalletCase />
-
-        {/* Case 02: the company */}
+        {/* The company */}
         <div className="mt-28 md:mt-40">
-          <CaseHead n="02" title={<>The Personal Wallet AI Company</>}>
+          <CaseHead n="01" title={<>The Personal Wallet AI Company</>}>
             A folder that works like a small company, with me as the only human. Each agent has one job, written down as its own
             agent file and skills.
           </CaseHead>
@@ -81,9 +77,9 @@ export default function AiLab() {
           </div>
         </div>
 
-        {/* Case 03: side by side */}
+        {/* Side by side */}
         <div className="mt-28 md:mt-40">
-          <CaseHead n="03" title={<>Two AI coders, one codebase, zero collisions</>}>
+          <CaseHead n="02" title={<>Two AI coders, one codebase, zero collisions</>}>
             Codex builds in its own Git worktree while Claude researches, writes and checks. A lock allows one Codex job at a time, a
             guard hook blocks risky commands, and nothing reaches the main app before Quinn’s review and my approval.
           </CaseHead>
@@ -94,7 +90,7 @@ export default function AiLab() {
 
         {/* Pixel office */}
         <div className="mt-28 md:mt-40">
-          <CaseHead n="04" title={<>Watching my agents work, live</>}>
+          <CaseHead n="03" title={<>Watching my agents work, live</>}>
             I set up the open-source Pixel Agents extension in VS Code to see every agent as a character at its desk. This office is
             my own pixel-art version of it, running right here.
           </CaseHead>
@@ -125,7 +121,7 @@ export default function AiLab() {
 
         {/* Skills + agent file */}
         <div className="mt-28 md:mt-40">
-          <CaseHead n="05" title={<>Twelve skills I wrote for my agents</>}>
+          <CaseHead n="04" title={<>Twelve skills I wrote for my agents</>}>
             Skills are written playbooks an agent loads when it needs them. The company runs on 24, and these 12 are mine.
           </CaseHead>
           <div className="mt-14 grid grid-cols-1 gap-8 lg:grid-cols-12">
@@ -155,7 +151,7 @@ export default function AiLab() {
 
         {/* Rules */}
         <div className="mt-28 md:mt-40">
-          <CaseHead n="06" title={<>Rules that keep AI honest</>}>
+          <CaseHead n="05" title={<>Rules that keep AI honest</>}>
             AI tends to promise features. So the company runs on rules, and the agents follow them on every piece of work.
           </CaseHead>
           <div className="mt-14 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">

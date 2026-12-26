@@ -21,7 +21,7 @@ export default function About() {
   }, []);
 
   const words = story.split(' ');
-  const highlight = new Set(['Tripoli,', 'Lebanon,', 'clean', 'data', 'AI', 'agents', 'Berlin', 'faster,', 'smarter', 'human.']);
+  const highlight = new Set(['Tripoli,', 'Lebanon,', 'clean', 'data', 'AI', 'agents', 'Berlin', 'decisions', 'UE']);
 
   return (
     <section id="about" className="relative overflow-hidden border-t border-line py-28 md:py-40">

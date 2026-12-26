@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import { site } from '@/lib/content';
 
 const links = [
+  { href: '#projects', label: 'Projects' },
   { href: '#ai-lab', label: 'AI Lab' },
   { href: '#experience', label: 'Experience' },
   { href: '#certificates', label: 'Certificates' },
@@ -50,7 +51,7 @@ export default function Nav() {
               <li key={l.href}>
                 <a
                   href={l.href}
-                  className="flex min-h-11 items-center rounded-full px-4 text-[14px] text-muted transition-colors duration-300 hover:bg-ink/5 hover:text-ink"
+                  className="flex min-h-11 items-center rounded-full px-2 lg:px-4 text-[14px] text-muted transition-colors duration-300 hover:bg-ink/5 hover:text-ink"
                 >
                   {l.label}
                 </a>
@@ -90,11 +91,11 @@ export default function Nav() {
         }`}
         hidden={!open}
       >
-        <div className="wrap flex h-full flex-col justify-between pb-10 pt-28">
+        <div data-lenis-prevent className="wrap flex h-full flex-col justify-between gap-6 overflow-y-auto pb-10 pt-24">
           <ul className="flex flex-col gap-1">
             {[...links, { href: '#contact', label: 'Contact' }].map((l, i) => (
               <li key={l.href} style={{ transitionDelay: `${open ? 60 + i * 45 : 0}ms` }} className={`transition-all duration-700 ease-[var(--ease-out-expo)] ${open ? 'translate-y-0 opacity-100' : 'translate-y-4 opacity-0'}`}>
-                <a href={l.href} onClick={() => setOpen(false)} className="flex min-h-14 items-center text-4xl font-semibold tracking-tight">
+                <a href={l.href} onClick={() => { window.__lenis?.start(); setOpen(false); }} className="flex min-h-14 items-center text-4xl font-semibold tracking-tight">
                   {l.label}
                 </a>
               </li>
