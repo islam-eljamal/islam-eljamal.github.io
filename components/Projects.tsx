@@ -70,8 +70,8 @@ const samples = [
   { image: 'ticket', label: 'Ferry pass', alt: 'Fictional ferry pass from Napoli to Capri', result: 'The copy covers the email and QR code. The passenger’s name and route are still visible.' },
 ];
 
-function PhotoReview() {
-  const [scene, setScene] = useState(0);
+function PhotoReview({ initialScene }: { initialScene: number }) {
+  const [scene, setScene] = useState(initialScene);
   const sample = samples[scene];
   const slider = useRef<HTMLInputElement>(null);
   const frame = useRef<HTMLDivElement>(null);
@@ -182,6 +182,29 @@ function Staffing() {
   );
 }
 
+export function PrivacyCase({ detail = false }: { detail?: boolean }) {
+  const Title = detail ? 'h1' : 'h3';
+  return (
+    <article id="privacy-lens" className="project-row">
+      <div>
+        <span className="eyebrow">{detail ? 'iPhone app / Case study' : '01 / iPhone app'}</span>
+        <Title data-reveal="heading" className="project-title">Privacy Lens</Title>
+        <div data-reveal="rise">
+          <p className="project-hook">{detail ? 'Would you share this ferry pass?' : 'What else am I sharing with this photo?'}</p>
+          <p className="project-body">{detail ? 'I covered the QR code and email address. The passenger’s name is still on the ticket. Privacy Lens lets you review what people can see in a picture and what they can learn from hidden file details like GPS coordinates.' : 'A photo can reveal where it was taken even when there’s no address in sight. Privacy Lens lets you remove GPS tags and cover faces, text or codes on your iPhone. It reopens the copy to check your edits.'}</p>
+          <p className="project-body">I defined the privacy rules and used AI to build and test the app in the iPhone simulator. Drag the divider to see what each fictional example still reveals.</p>
+          <div className="flex flex-wrap gap-2">{['SwiftUI', 'Apple Vision', 'ImageIO'].map(t => <span className="chip" key={t}>{t}</span>)}</div>
+          <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
+            <Demo project={projects[0]} />
+            {!detail && <a href="/privacy-lens/" className="link-draw py-2 text-[15px]">Case study <span aria-hidden className="ml-1 text-accent">↗</span></a>}
+          </div>
+        </div>
+      </div>
+      <div data-reveal="rise" data-delay="0.1"><PhotoReview initialScene={detail ? 1 : 0} /></div>
+    </article>
+  );
+}
+
 export default function Projects() {
   return (
     <section id="projects" className="wrap mt-24 md:mt-32">
@@ -195,20 +218,7 @@ export default function Projects() {
           ))}
         </nav>
       </div>
-      <article id="privacy-lens" className="project-row">
-        <div>
-          <span className="eyebrow">01 / iPhone app</span>
-          <h3 data-reveal="heading" className="project-title">Privacy Lens</h3>
-          <div data-reveal="rise">
-            <p className="project-hook">What else am I sharing with this photo?</p>
-            <p className="project-body">A photo can reveal where it was taken even when there’s no address in sight. Privacy Lens lets you remove GPS tags and cover faces, text or codes on your iPhone. It reopens the copy to check your edits.</p>
-            <p className="project-body">I defined the privacy rules and used AI to build and test the app in the iPhone simulator. Drag the divider to see what each fictional example still reveals.</p>
-            <div className="flex flex-wrap gap-2">{['SwiftUI', 'Apple Vision', 'ImageIO'].map(t => <span className="chip" key={t}>{t}</span>)}</div>
-            <div className="mt-7"><Demo project={projects[0]} /></div>
-          </div>
-        </div>
-        <div data-reveal="rise" data-delay="0.1"><PhotoReview /></div>
-      </article>
+      <PrivacyCase />
 
       <article id="project-intelligence" className="project-row">
         <div className="lg:order-2">

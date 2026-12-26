@@ -5,7 +5,7 @@
   padding-block: clamp(2.25rem, 4.5vw, 4.5rem);
   border-top: 1px solid var(--color-line);
 }
-.project-row:first-of-type { margin-top: 2.5rem; }
+#projects .project-row:first-of-type { margin-top: 2.5rem; }
 .project-row, #personal-wallet { scroll-margin-top: 82px; }
 .project-row > * { min-width: 0; }
 .project-title {
@@ -151,7 +151,7 @@
 .project-modal[open] { animation: feedin .38s var(--ease-out-expo); }
 .project-modal::backdrop { background: #050504ea; backdrop-filter: blur(12px); }
 html:has(.project-modal[open]) { overflow: hidden; }
-#projects button { cursor: pointer; }
+.project-row button, #personal-wallet button { cursor: pointer; }
 @media (min-width: 1024px) {
   .project-row { grid-template-columns: 1fr 1.12fr; gap: clamp(3rem, 6vw, 6rem); }
   .project-row:nth-of-type(2) { grid-template-columns: 1.12fr 1fr; }
